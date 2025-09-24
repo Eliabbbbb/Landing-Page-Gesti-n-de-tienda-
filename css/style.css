@@ -1,0 +1,15 @@
+img {
+    width: 40%;
+    display: block;       /* convierte la imagen en un bloque */
+    margin-left: auto;    /* centra horizontalmente */
+    margin-right: auto;   /* centra horizontalmente */
+}
+
+h1{
+    font-size: 70px;
+}
+
+.btn{
+    display: block;       /* convierte la imagen en un bloque */
+    margin-right: auto;   /* centra horizontalmente */
+}
